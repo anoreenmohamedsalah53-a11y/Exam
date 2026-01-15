@@ -1,0 +1,13 @@
+#app-loading-overlay {
+    display: flex;
+}
+#app-loading-overlay {
+    display: flex;
+    opacity: 1;
+    transition: opacity 0.5s ease;
+}
+
+#app-loading-overlay.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
